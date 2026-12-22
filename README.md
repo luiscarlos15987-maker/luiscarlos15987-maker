@@ -5,9 +5,9 @@
 
 ## `01 / whoami` · Sobre mim
 
-Sou estudante de ADS. Gosto de pegar uma tarefa repetitiva e transformá-la em um fluxo que outra pessoa consiga testar, revisar e reproduzir. Nos meus projetos, trabalho com validação de dados, integração com APIs e geração de relatórios.
+Sou estudante de Análise e Desenvolvimento de Sistemas (ADS). Desenvolvo projetos de automação e dados para transformar tarefas repetitivas em processos testáveis, revisáveis e reproduzíveis. Meu portfólio reúne validação de dados, integração com APIs REST, consultas SQL e relatórios, além de exercícios de desenvolvimento web.
 
-**Busco estágio em TI, suporte ou automação**, de preferência remoto.
+**Busco estágio em TI, automação, dados ou desenvolvimento web**, preferencialmente remoto.
 
 ## `02 / ls projetos` · Projetos em destaque
 
@@ -17,15 +17,20 @@ Sou estudante de ADS. Gosto de pegar uma tarefa repetitiva e transformá-la em u
 </p>
 <p>
 <a href="https://github.com/luiscarlos15987-maker/portfolio-ia-varejo-suporte"><img src="./assets/painel-luis/projeto-3.svg" width="48%" alt="Python e SQL para varejo: De arquivos CSV a consultas e relatórios. Python  ·  SQLite  ·  CSV"></a>
-<a href="https://github.com/luiscarlos15987-maker/angular-primeiro-projeto"><img src="./assets/painel-luis/projeto-4.svg" width="48%" alt="Login responsivo em Angular: Validação de formulário no navegador. Angular  ·  TypeScript  ·  CSS"></a>
+<a href="https://github.com/luiscarlos15987-maker/angular-primeiro-projeto"><img src="./assets/painel-luis/projeto-4.svg" width="48%" alt="Primeira aplicação Angular: Apresentação acadêmica com componentes. Angular  ·  TypeScript  ·  CSS"></a>
 </p>
 
-- **[Cinco agentes de IA](https://github.com/luiscarlos15987-maker/Cinco-agentes-de-IA):** da validação de dados de uma API ao relatório TXT, com auditoria e revisão humana.
-- **[Demonstrações de automação e IA](https://github.com/luiscarlos15987-maker/demonstracoes-automacao-ia):** aprovação de propostas, triagem de suporte, análise de legendas e painel de tarefas.
-- **[Portfólio de varejo e suporte](https://github.com/luiscarlos15987-maker/portfolio-ia-varejo-suporte):** relatórios em Python a partir de CSV, consultas em SQLite e protótipo de painel de atendimento.
-- **[Login em Angular](https://github.com/luiscarlos15987-maker/angular-primeiro-projeto):** tela responsiva com validação de formulário no navegador, sem autenticação em servidor.
+- **[Cinco agentes de IA](https://github.com/luiscarlos15987-maker/Cinco-agentes-de-IA)** · Demonstração com teste manual local: consulta de API, validação JavaScript, fluxo multiagente e relatório TXT. Possui verificações automatizadas; não é uma integração de produção.
+- **[Demonstrações de automação e IA](https://github.com/luiscarlos15987-maker/demonstracoes-automacao-ia)** · Protótipos locais com dados fictícios: aprovação de propostas, triagem de suporte, análise de legendas e painel de tarefas. Incluem testes; o Escritório IA é uma simulação visual.
+- **[Portfólio de varejo e suporte](https://github.com/luiscarlos15987-maker/portfolio-ia-varejo-suporte)** · Demonstração local: relatórios de CSV com Python/SQLite, atendimento com recuperação de fontes e painel. 11 testes automatizados aprovados na revisão de 22/12/2026; geração opcional por modelo real não testada nessa revisão.
+- **[Primeira aplicação Angular](https://github.com/luiscarlos15987-maker/angular-primeiro-projeto)** · Exercício acadêmico de componentes e interpolação em TypeScript, com uma página de apresentação. Não inclui login nem autenticação.
 
-Para testar, comece pelo README do projeto. Os exemplos são acadêmicos ou de demonstração e não são serviços em produção.
+### Outros projetos em desenvolvimento
+
+- **[Projetos integrados ADS](https://github.com/luiscarlos15987-maker/projeto_integrados_ads)** · Protótipos acadêmicos de cadastro fictício, avaliação de produto e SQL. 5 testes Python aprovados na revisão de 22/12/2026.
+- **[Analisador de gastos](https://github.com/luiscarlos15987-maker/ps2025)** · Exercício Python de cálculos de despesas e percentuais; em revisão de validação de entradas.
+
+Para reproduzir, comece pelo README de cada repositório. Os projetos usam exemplos acadêmicos ou dados fictícios; não são serviços em produção. Resultados de testes são evidências limitadas à versão e ao escopo verificados.
 
 ## `03 / cat stack` · Tecnologias que uso
 

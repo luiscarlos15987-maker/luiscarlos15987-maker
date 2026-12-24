@@ -6,7 +6,7 @@
 
 Transformo processos repetitivos em soluções organizadas, testáveis e reproduzíveis. Meu foco é integrar sistemas, validar dados e criar relatórios úteis para equipes de operações, suporte técnico e negócios.
 
-[Conheça meu LinkedIn](https://www.linkedin.com/in/luis-carlos-silva-rodrigues-98810a397/) · [Explore meus repositórios públicos](https://github.com/luiscarlos15987-maker?tab=repositories)
+[**Portfólio interativo**](https://luis-carlos-dev.lunarmango4096.chatgpt.site) · [Conheça meu LinkedIn](https://www.linkedin.com/in/luis-carlos-silva-rodrigues-98810a397/) · [Explore meus repositórios públicos](https://github.com/luiscarlos15987-maker?tab=repositories)
 
 ## 01 / O que posso ajudar a construir
 
